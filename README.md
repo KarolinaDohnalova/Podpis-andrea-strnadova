@@ -1,0 +1,2 @@
+# Podpis-andrea-strnadova
+
